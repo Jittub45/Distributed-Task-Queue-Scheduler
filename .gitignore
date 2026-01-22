@@ -1,0 +1,64 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+
+/PROJECT_EXPLANATION.txt
+/PROJECT_QA_60.txt
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+.eggs/*
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# Testing & type checking
+.pytest_cache/
+pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pyre/
+
+# Celery & scheduling
+celerybeat-schedule
+celerybeat.pid
+celerybeat.db
+flower.db
+
+# Redis local persistence (if run locally)
+dump.rdb
+appendonly.aof
+
+# Logs
+*.log
+logs/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.iml
+
+# Node/Web (if introduced later)
+node_modules/
+.cache/
+# Build outputs
+build/
+public/dist/
+
+# Notebooks
+.ipynb_checkpoints/
